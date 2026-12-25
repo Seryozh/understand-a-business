@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="152" viewBox="0 0 720 152" role="img" aria-labelledby="title">
-  <title id="title">Seven accounts → The free plan → Who wrote it?</title>
+  <title id="title">Seven accounts → The free plan → The disclosure</title>
   <style>
     svg {
       --ink: #202a42;
@@ -67,6 +67,6 @@
       <circle class="page" cx="92" cy="49" r="22"/>
       <text x="92" y="54" text-anchor="middle" class="mark" style="font-size:11px">Investor</text>
     </g>
-    <text class="caption" x="73" y="127">Who wrote it?</text>
+    <text class="caption" x="73" y="127">The disclosure</text>
   </g>
 </svg>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="152" viewBox="0 0 720 152" role="img" aria-labelledby="title">
-  <title id="title">Five days late → The owner calls → Who can wait?</title>
+  <title id="title">Five days late → The owner calls → Two owners</title>
   <style>
     svg {
       --ink: #202a42;
@@ -71,6 +71,6 @@
       <ellipse class="tint" cx="109" cy="76" rx="20" ry="5"/>
       <path d="M17 65q20 9 40 0M17 70q20 9 40 0M17 75q20 9 40 0" stroke="var(--pen)"/>
     </g>
-    <text class="caption" x="73" y="127">Who can wait?</text>
+    <text class="caption" x="73" y="127">Two owners</text>
   </g>
 </svg>
