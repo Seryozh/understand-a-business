@@ -1,0 +1,4 @@
+interface:
+  display_name: "Understand a Business"
+  short_description: "Understand customers and prepare for a client call"
+  default_prompt: "Use $understand-a-business to help me understand this company and get ready for a client conversation."
