@@ -4,15 +4,15 @@ A Codex skill that helps you get to know a company before your first call with i
 
 ## Who would you trust to run 100 agents?
 
-I built an agent that searched public conversations for potential customers. To demo it, I picked a company that sells legal services by subscription and hit record.
+I built an agent to find potential customers in public conversations. I decided to test it on OneGC, a company that gives startups access to lawyers for a monthly fee.
 
-I could explain how my agent found a post. I got stuck trying to explain why the person who wrote it would pay for a lawyer every month. A hundred agents would have given me a much longer list of people I was unsure about.
+I got stuck when I tried to record the demo. I could ask 100 agents to find founders who needed a lawyer to review a contract. I didn’t know how to spot the ones who’d keep paying OneGC after the contract was signed.
 
 **I’d spent hours giving my agent context. I needed some of that context in my own head.**
 
 ![A puzzled reader at a laptop investigates a business with an AI assistant, then sits down with the founder.](stories/conversation.png)
 
-So I gave Codex the company’s website and asked it to put me in the customer’s shoes. A few minutes into the exercise, I was ready to pay $1,000 and already planning to cancel.
+So I gave Codex OneGC’s website and asked it to put me in the customer’s shoes. A few minutes into the exercise, I was ready to pay $1,000 and already planning to cancel.
 
 That conversation became this skill. Give Codex a URL, then tell it what you’d actually do. If you’d never pay for the product, say so. Codex follows your reasoning and checks your assumptions against public sources when it can.
 
@@ -22,13 +22,11 @@ I’ve condensed four conversations from when I was building the skill. Each sta
 
 ### [OneGC](https://onegc.com/)
 
-OneGC, the company in my demo, gives startup founders access to lawyers for a monthly fee.
-
 ![A $24,000 deal, a contract with 14 edits, then another monthly bill.](stories/onegc.svg)
 
 In our scenario, an agency wants to pay my startup $24,000 a year. I told Codex I’d draft the contract with ChatGPT.
 
-So Codex put me in the next scene. The agency’s lawyers have sent back 14 edits. They want me on the hook for a data breach, and we have a call tomorrow.
+Then the agency’s lawyers send back 14 edits. They want me on the hook for a data breach, and we have a call tomorrow.
 
 At that point I’d happily pay OneGC $1,000 to handle it. Then I caught myself trying to figure out how to pay just once.
 
