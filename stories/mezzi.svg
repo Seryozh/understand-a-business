@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="152" viewBox="0 0 720 152" role="img" aria-labelledby="title">
+  <title id="title">Seven accounts → The free plan → Who wrote it?</title>
+  <style>
+    svg {
+      --ink: #202a42;
+      --line: #36435d;
+      --thin: #a2adbc;
+      --pen: #b44117;
+      --sheet: #fff;
+      --paper: #edf3f9;
+      --tint: #ffeadb;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --ink: #f1f6fc;
+        --line: #c3cee0;
+        --thin: #79869c;
+        --pen: #ffa271;
+        --sheet: #141b27;
+        --paper: #27364a;
+        --tint: #472f26;
+      }
+    }
+    .art { fill: none; stroke: var(--line); stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round }
+    .arrow { fill: none; stroke: var(--thin); stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round }
+    .hand { stroke: var(--pen); stroke-width: 1.85 }
+    .rule { stroke: var(--thin) }
+    .page { fill: var(--sheet) }
+    .back { fill: var(--paper) }
+    .tint { fill: var(--tint); stroke: var(--pen) }
+    text { font: 500 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; stroke: none; fill: var(--ink) }
+    .caption { font-size: 21px; font-weight: 500; text-anchor: middle; letter-spacing: -.35px }
+    .amount { font-size: 17px; font-weight: 600; letter-spacing: -.6px }
+    .mark { fill: var(--pen); stroke: none }
+  </style>
+  <path class="arrow" d="M196 58h87m-9-6 9 6-9 6M436 58h87m-9-6 9 6-9 6"/>
+  <g transform="translate(47 8)">
+    <g class="art">
+      <path class="rule" d="M39 12H52L85 48M39 24H52L85 48M39 36H52L85 48M39 48H85M39 60H52L85 48M39 72H52L85 48M39 84H52L85 48"/>
+      <path class="back" d="M13 8h27v8H13ZM13 20h27v8H13ZM13 32h27v8H13ZM13 44h27v8H13ZM13 56h27v8H13ZM13 68h27v8H13ZM13 80h27v8H13Z"/>
+      <path class="hand" d="M18 12h5m-5 12h9m-9 12h4m-4 12h13m-13 12h6m-6 12h10m-10 12h5"/>
+      <rect class="page" x="81" y="23" width="53" height="50" rx="6"/>
+      <path class="rule" d="M81 34h53M88 28h1m4 0h1M90 63h35"/>
+      <path class="hand" d="m90 55 6-5 6 3 8-11 7 5 8-8"/>
+    </g>
+    <text class="caption" x="73" y="127">Seven accounts</text>
+  </g>
+  <g transform="translate(287 8)">
+    <g class="art">
+      <rect class="back" x="19" y="13" width="108" height="70" rx="6"/>
+      <rect class="page" x="19" y="10" width="108" height="70" rx="6"/>
+      <path class="rule" d="M19 29h108M30 19h1m5 0h1m5 0h1M72 47h43M72 54h26M72 61h35"/>
+      <text class="mark amount" x="33" y="60">$0</text>
+      <path class="hand" d="M59 40C42 32 20 43 25 58s36 12 38 -2Q65 44 50 42"/>
+      <circle class="tint" cx="114" cy="70" r="16"/><path class="hand" d="M114 60v10l6 4"/>
+    </g>
+    <text class="caption" x="73" y="127">The free plan</text>
+  </g>
+  <g transform="translate(527 8)">
+    <g class="art">
+      <rect class="page" x="24" y="8" width="83" height="79" rx="2"/>
+      <text x="35" y="26">Review</text>
+      <path class="rule" d="M35 36h59M35 41h43M35 57h59M35 62h55M35 67h35M35 77h41"/>
+      <path class="hand" d="M35 48h59"/>
+      <circle class="tint" cx="92" cy="49" r="26"/>
+      <path class="hand" d="m111 68 19 18m-21-16 18 18" stroke-width="2"/>
+      <circle class="page" cx="92" cy="49" r="22"/>
+      <text x="92" y="54" text-anchor="middle" class="mark" style="font-size:11px">Investor</text>
+    </g>
+    <text class="caption" x="73" y="127">Who wrote it?</text>
+  </g>
+</svg>

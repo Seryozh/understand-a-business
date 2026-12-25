@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="152" viewBox="0 0 720 152" role="img" aria-labelledby="title">
+  <title id="title">The draft → The negotiation → Month two</title>
+  <style>
+    svg {
+      --ink: #202a42;
+      --line: #36435d;
+      --thin: #a2adbc;
+      --pen: #b44117;
+      --sheet: #fff;
+      --paper: #edf3f9;
+      --tint: #ffeadb;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --ink: #f1f6fc;
+        --line: #c3cee0;
+        --thin: #79869c;
+        --pen: #ffa271;
+        --sheet: #141b27;
+        --paper: #27364a;
+        --tint: #472f26;
+      }
+    }
+    .art { fill: none; stroke: var(--line); stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round }
+    .arrow { fill: none; stroke: var(--thin); stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round }
+    .hand { stroke: var(--pen); stroke-width: 1.85 }
+    .rule { stroke: var(--thin) }
+    .page { fill: var(--sheet) }
+    .back { fill: var(--paper) }
+    .tint { fill: var(--tint); stroke: var(--pen) }
+    text { font: 500 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; stroke: none; fill: var(--ink) }
+    .caption { font-size: 21px; font-weight: 500; text-anchor: middle; letter-spacing: -.35px }
+    .amount { font-size: 17px; font-weight: 600; letter-spacing: -.6px }
+    .mark { fill: var(--pen); stroke: none }
+  </style>
+  <path class="arrow" d="M196 58h87m-9-6 9 6-9 6M436 58h87m-9-6 9 6-9 6"/>
+  <g transform="translate(47 8)">
+    <g class="art">
+      <rect class="back" x="15" y="10" width="116" height="73" rx="5"/>
+      <rect class="page" x="20" y="15" width="106" height="63" rx="2"/>
+      <path class="back" d="M6 82H140L135 87H11Z"/><path d="M63 82h20"/>
+      <path class="rule" d="M21 26H125M28 20h1m4 0h1m4 0h1"/>
+      <path d="M34 36H77M34 42h66M34 48h53" class="rule"/>
+      <text class="amount" x="33" y="68">$24,000</text>
+      <path class="hand" d="M99 56v13"/>
+    </g>
+    <text class="caption" x="73" y="127">The draft</text>
+  </g>
+  <g transform="translate(287 8)">
+    <g class="art">
+      <path class="back" d="M38 10H106V91H38Z" transform="rotate(5 72 51)"/>
+      <path class="page" d="M33 5H91L103 17V86H33Z"/><path d="M91 5V17H103"/>
+      <path d="M44 19h27M44 29h47M44 34h33M44 48h47M44 53h35M44 58h44M44 70h18M44 76h30" class="rule"/>
+      <path class="hand" d="M41 34h39M44 40h39M53 58h30M73 69q6 -13 10 -3t10 0"/>
+      <path class="tint" d="M98 18h24a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5h-15l-9 7v-7a5 5 0 0 1-5-5V23a5 5 0 0 1 5-5Z"/>
+      <text class="mark" x="110" y="35" text-anchor="middle">14</text>
+    </g>
+    <text class="caption" x="73" y="127">The negotiation</text>
+  </g>
+  <g transform="translate(527 8)">
+    <g class="art">
+      <rect class="back" x="21" y="17" width="97" height="67" rx="5"/>
+      <rect class="page" x="21" y="13" width="97" height="67" rx="5"/>
+      <path class="back" d="M21 30V18a5 5 0 0 1 5-5h87a5 5 0 0 1 5 5v12Z"/>
+      <path d="M38 8v11M58 8v11M79 8v11M100 8v11" stroke-width="3"/>
+      <path class="rule" d="M35 30v49M49 30v49M63 30v49M77 30v49M91 30v49M105 30v49M21 42h97M21 55h97M21 67h97"/>
+      <path class="hand" d="m52 48 3 3 6-8"/>
+      <circle class="tint" cx="104" cy="65" r="23"/>
+      <path class="hand" d="M94 56a13 13 0 0 1 22 3m-1-7 1 8-8-1M114 74a13 13 0 0 1-22-3m1 7-1-8 8 1"/>
+      <text class="mark" x="104" y="70" text-anchor="middle">$</text>
+    </g>
+    <text class="caption" x="73" y="127">Month two</text>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="152" viewBox="0 0 720 152" role="img" aria-labelledby="title">
+  <title id="title">£25m short → A phone number → An introduction</title>
+  <style>
+    svg {
+      --ink: #202a42;
+      --line: #36435d;
+      --thin: #a2adbc;
+      --pen: #b44117;
+      --sheet: #fff;
+      --paper: #edf3f9;
+      --tint: #ffeadb;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --ink: #f1f6fc;
+        --line: #c3cee0;
+        --thin: #79869c;
+        --pen: #ffa271;
+        --sheet: #141b27;
+        --paper: #27364a;
+        --tint: #472f26;
+      }
+    }
+    .art { fill: none; stroke: var(--line); stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round }
+    .arrow { fill: none; stroke: var(--thin); stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round }
+    .hand { stroke: var(--pen); stroke-width: 1.85 }
+    .rule { stroke: var(--thin) }
+    .page { fill: var(--sheet) }
+    .back { fill: var(--paper) }
+    .tint { fill: var(--tint); stroke: var(--pen) }
+    text { font: 500 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; stroke: none; fill: var(--ink) }
+    .caption { font-size: 21px; font-weight: 500; text-anchor: middle; letter-spacing: -.35px }
+    .amount { font-size: 17px; font-weight: 600; letter-spacing: -.6px }
+    .mark { fill: var(--pen); stroke: none }
+  </style>
+  <path class="arrow" d="M196 58h87m-9-6 9 6-9 6M436 58h87m-9-6 9 6-9 6"/>
+  <g transform="translate(47 8)">
+    <g class="art">
+      <path class="rule" d="M6 75q28-12 65-4t68 1M9 83q57-10 98-3t31-1"/>
+      <path class="back" d="M95 35h3l2 40h-7ZM119 48h2l2 23h-6Z"/>
+      <path d="m96 35 6-20m-6 20-21 5m21-5 15 14m9-1 6-13m-6 13-14 1m14-1 8 12"/>
+      <path class="page" d="M44 34h4l3 46h-10Z"/>
+      <path class="tint" d="M46 34Q39 8 42 3Q47 9 46 34ZM46 34Q27 54 16 54Q24 44 46 34ZM46 34Q72 37 76 48Q61 44 46 34Z"/>
+      <circle cx="46" cy="34" r="4" class="page"/>
+      <circle cx="96" cy="35" r="2.5" class="page"/><circle cx="120" cy="48" r="1.5" class="page"/>
+    </g>
+    <text class="caption" x="73" y="127">£25m short</text>
+  </g>
+  <g transform="translate(287 8)">
+    <g class="art">
+      <rect class="back" x="41" y="6" width="58" height="86" rx="8"/>
+      <rect class="page" x="39" y="4" width="58" height="86" rx="8"/>
+      <path d="M62 10h12m-13 74h14"/>
+      <circle cx="68" cy="33" r="15" class="back"/>
+      <circle cx="68" cy="29" r="5" class="page"/>
+      <path class="page" d="M58 43q10-15 20 0-10 9-20 0Z"/>
+      <path class="rule" d="M50 56h36m-29 5h22"/>
+      <circle cx="68" cy="72" r="5" class="tint"/>
+      <path class="hand" d="M103 25q10 7 0 16M109 20q17 13 0 26M32 25q-10 7 0 16M26 20q-17 13 0 26"/>
+    </g>
+    <text class="caption" x="73" y="127">A phone number</text>
+  </g>
+  <g transform="translate(527 8)">
+    <g class="art">
+      <path class="hand" d="m37 53 23-16m25 0 23 16"/>
+      <path d="m51 37 9 0-3 8m42 7 9 1-3-8" class="hand"/>
+      <path class="rule" d="M46 70H99" stroke-dasharray="3 4"/>
+      <circle class="page" cx="26" cy="55" r="9"/>
+      <path class="back" d="M9 81v-4c0-16 34-16 34 0v4Z"/>
+      <circle class="page" cx="73" cy="17" r="10"/>
+      <path class="tint" d="M56 45v-3c0-17 34-17 34 0v3Z"/>
+      <circle class="page" cx="120" cy="55" r="9"/>
+      <path class="back" d="M103 81v-4c0-16 34-16 34 0v4Z"/>
+    </g>
+    <text class="caption" x="73" y="127">An introduction</text>
+  </g>
+</svg>
