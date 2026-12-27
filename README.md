@@ -1,55 +1,40 @@
-# Understand a Business
+# Understand Anything
 
-Give Codex a company’s website. It puts you in a customer’s shoes and asks what you’d do.
+A [Codex skill](skills/understand-anything/SKILL.md) built around one request.
 
-The conversation helps you understand **why people buy** and **what to ask the founder**.
+> Help me develop an intuitive understanding of something unfamiliar until I can think independently about it, challenge assumptions and arrive at my own conclusions.
 
-![A puzzled reader at a laptop investigates a business with an AI assistant, then sits down with the founder.](stories/conversation.png)
+![The same curious reader behind a crowded café counter, studying a map in a storm and tossing a ball on a moving train.](stories/three-questions.png)
+
+**You** · How can my café be full all morning and still lose money?
+
+**Codex** · It’s noon. You recognize every face from nine this morning. What would you look for in the receipts?
+
+That’s where Codex waits. If you’re missing a fact, it explains it. If you’re about to figure something out, it gives you room.
 
 ## Try it
 
-Paste this into Codex to install the skill.
+Paste this into Codex.
 
 ```text
-Use $skill-installer to install https://github.com/Seryozh/understand-a-business/tree/main/skills/understand-a-business
+Use $skill-installer to install
+https://github.com/Seryozh/understand-a-business/tree/main/skills/understand-anything
 ```
 
-Or [download the ZIP](https://github.com/Seryozh/understand-a-business/releases/latest/download/understand-a-business.zip) and unzip it into `~/.agents/skills/`.
+Or [download the ZIP](https://github.com/Seryozh/understand-a-business/releases/latest/download/understand-anything.zip) and extract it into `~/.codex/skills/`.
 
-Restart Codex, then try this with any company URL.
+Then try one of these.
 
 ```text
-Use $understand-a-business with https://onegc.com
+$understand-anything https://onegc.com
 ```
 
-Say **“Prepare the interview”** to plan the call. Say **“Start fresh”** to skip past chats.
+```text
+$understand-anything I'm designing a hurricane app. When do families decide to leave?
+```
 
-## What it feels like
+```text
+$understand-anything I toss a ball up on a train. Why doesn't it land behind me?
+```
 
-I played the customer in four hypothetical scenarios.
-
-### [OneGC](https://onegc.com/)
-
-![A $24,000 deal, a contract with 14 edits, then another monthly bill.](stories/onegc.svg)
-
-OneGC offers legal help by subscription. My client sends back 14 edits to a $24,000 contract. I’d happily pay $1,000 for a lawyer, then cancel once we signed.
-
-That made me curious about what keeps other founders paying month after month.
-
-### [Fyxed](https://fyxed.com/)
-
-![Rent arrives five days late. The owner calls. Two owners have different amounts in savings.](stories/fyxed.svg)
-
-I manage a rental. The tenant is five days late, so I’d use Fyxed to pay the owner on time. But if the owner has to cover the fee, they might prefer to wait.
-
-### [GreyTail Advisory](https://greytailadvisory.com/)
-
-![A wind farm needs another £25 million. A developer weighs calling a lender directly against getting an introduction.](stories/greytail.svg)
-
-I need another £25 million to build a wind farm. Even with the lender’s phone number, I’d still hire a GreyTail adviser. The lender trusts him and has never heard of me.
-
-### [Mezzi](https://www.mezzi.com/)
-
-![Seven investment accounts, a free plan and a closer look at a reviewer’s disclosure.](stories/mezzi.svg)
-
-I could track seven investment accounts for free. To understand why people upgraded, I looked at a [glowing review](https://www.financialsamurai.com/mezzi-review/). The author was an investor and [paid promoter](https://www.mezzi.com/financial-samurai/). I’d want to hear from recent subscribers, too.
+With a company URL, you get to be the customer. [See four examples.](stories/README.md)

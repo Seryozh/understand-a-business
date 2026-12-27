@@ -1,0 +1,4 @@
+interface:
+  display_name: "Understand Anything"
+  short_description: "Build intuition and draw your own conclusions"
+  default_prompt: "Use $understand-anything to help me think through something unfamiliar and reach my own conclusions."
