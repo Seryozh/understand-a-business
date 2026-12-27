@@ -9,15 +9,11 @@
   <a href="skills/understand-anything/SKILL.md">Read the skill</a>
 </p>
 
-One way to tell if you understand something is to change one detail and see if you can predict what happens next.
+We spend hours giving AI agents the context they need to do a good job. **Do we know enough to tell if they did?**
 
-This Codex skill gives you a situation to think through and a partner to bounce ideas off. You can challenge its reasoning, and it’ll challenge yours. When you’re missing a fact, Codex explains it. When you’re close to figuring something out, it asks a question and waits.
+You can read a report, understand every sentence and still have no idea whether to act on the recommendation.
 
-**Your café is full and you’re barely breaking even.** You’re thinking of limiting laptop use to two hours. Then you notice that the people who stay all morning are the ones who buy lunch.
-
-**You’re designing a hurricane app.** Before you sketch the first screen, imagine you have two dogs, no car and a neighbor who can give you a ride out of town. You have twenty minutes to decide. What do you need to know?
-
-**You’re on a train moving at a steady speed.** You toss a ball straight up and it lands back in your hand. On the next toss the train starts braking. Where do you reach to catch it?
+This skill lets you talk it through with Codex. Tell it what makes sense to you and where you disagree. Codex explains unfamiliar ideas as they come up and pushes back if it sees a gap in your reasoning. When you’re close to figuring something out yourself, it asks a question and waits.
 
 ## Try it
 
@@ -29,14 +25,14 @@ skills/understand-anything from
 Seryozh/understand-a-business
 ```
 
-Then try a question of your own or start with this one.
+The next time Codex suggests a plan, try this in the same chat.
 
 ```text
 $understand-anything
-How can losing a game be fun?
+What are we taking for granted?
 ```
 
-For a company, put its website after `$understand-anything`. You get to play the customer and decide whether to buy. [See four examples.](stories/README.md)
+You can also start with any subject you’re curious about. For a company, just give Codex its website. You get to play the customer and decide whether you’d buy. [See four examples.](stories/README.md)
 
 <details>
 <summary>Manual install and chat history</summary>
